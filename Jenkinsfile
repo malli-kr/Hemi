@@ -38,7 +38,7 @@ pipeline {
         stage('SonarQube Analysis') {
             steps {
                 echo 'Running SonarQube analysis...'
-                withSonarQubeEnv('SonarQube') {
+                withSonarQubeEnv('SonarQube-Local') {
                     bat 'mvn sonar:sonar'
                 }
             }
